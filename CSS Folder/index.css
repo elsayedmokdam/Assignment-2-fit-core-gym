@@ -1,0 +1,461 @@
+/***************************** General Styles  **********************************/
+div img{
+    width: 100%;
+}
+.clear{
+    clear: both;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+.heading h1{
+    font-size: 3rem;
+    text-align: center;
+}
+.heading p{
+    width: 55%;
+    margin: auto;
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: gray;
+}
+input,
+select, 
+textarea{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+label{
+    padding-bottom: 1%;
+    font-size: 1.5rem;
+    display: block;
+}
+span{
+    color: red;
+}
+.color-red{
+    color: red;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style-type: none;
+}
+/***************************** First Section and its container  **********************************/
+
+.container{
+    width: 80%;
+    margin: auto;
+    padding:4% 4%;
+    margin-top: 2%;
+    background-color:azure;
+    border-radius: 5%;
+    -webkit-border-radius: 5%;
+    -moz-border-radius: 5%;
+    -ms-border-radius: 5%;
+    -o-border-radius: 5%;
+}
+.heading-text{
+    width: 40%;
+    float: left;
+}
+.heading-text h1{
+    font-size: 60px;
+    font: bold;
+}
+.heading-text p{
+    font-size: 20px;
+    margin-bottom: 10%;
+    color: gray;
+}
+.heading-image{
+    width: 35%;
+    border-radius: 5%;
+    float: right;
+    margin-top: 5%;
+    margin-right: 5%;
+}
+.button1{
+    border-color: transparent;
+    background-color: black;
+    color: white;
+    margin-right: 1%;
+    padding: 5%;
+    font-size: 1rem;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    cursor: pointer;
+}
+.button2{
+    border-color:rgb(208, 207, 207);
+    background-color: transparent;
+    color:black;
+    padding: 5%;
+    font-size: 1rem;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    cursor: pointer;
+}
+/***************************** Second Sectionand and its container **********************************/
+
+.heading{
+    text-align: center;
+    background-color:aliceblue;
+    padding: 2%;
+    margin-bottom:1%;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+.benefits {
+    margin-top: 90px;
+    width: 100%;
+    margin-left: 2%;
+}
+.benefit{
+    width: 25%;
+    float: left;
+    padding: 30px;
+    margin: 1%;
+    text-align: center;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+.benefit .shape{
+    width: 40px;
+    height: 40px;
+    margin: auto;
+    padding: 5px; 
+    margin-block:5px ;
+    background-color: white;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+.benefit p{
+    margin-bottom: 2%;
+    color: gray;
+}
+.benefit h3{
+    margin-bottom: 10px;
+}
+.benefit1{
+    background-color: #e3f0ff;
+}
+.benefit2{
+    background-color: #d9fbe5;
+}
+.benefit3{
+    background-color: #f2e6ff;
+    padding-bottom: 4%;
+}
+.shape1{
+    border-top: 20px solid blue;
+    border-bottom: 20px solid blue;
+    border-left: 20px solid blue;
+    border-right: 20px solid blue;
+}
+.shape2{
+    border-top: 20px solid green;
+    border-bottom: 20px solid green;
+    border-left: 20px solid green;
+    border-right: 20px solid green;
+}
+.shape3{
+    border-top: 20px solid indigo;
+    border-bottom: 20px solid indigo;
+    border-left: 20px solid indigo;
+    border-right: 20px solid indigo;
+}
+/***************************** Footer of the Second Sectionand and its Container **********************************/
+.section-footer{
+    margin-top: 4%;
+}
+.section-footer-image{
+    width: 42%;
+    height: 50%;
+    float: left;
+    margin-right: 2%;
+    margin-top: 3%;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+.section-footer-text{
+    width: 50%;
+    float: left;
+    margin-inline: 2%;
+}
+.section-footer-text p{
+    color: gray;
+}
+.border{
+    width: 5px;
+    height: 80px;
+    background-color: black;
+    float: left;
+    margin-inline: 2% ;
+    margin-top: 5px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.bg-color{
+    background-color:floralwhite;
+    padding: 7px;
+    margin-bottom: 4px;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+/**************** Third Sectionand and its container **********************/
+/* body */
+.all-cards{
+    margin-top: 5%;
+    margin-left: 1.5%;
+}
+.card{
+    width: 28%;
+    float: left;
+    margin-right: 1%;
+    padding: 2%;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+
+.photo{
+    width: 25%; /* width-photo = 25% of width-card which = 28% of width-container which = 80% of width-page */
+    float: left;
+    margin-right: 2%;
+    margin-top: 3%;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+.name{
+    float: left;
+}
+.name h2{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+.name p{
+    color: gray;
+}
+.card p{
+    color: gray;
+}
+.card1{
+    background-color:#e3f0ff ;
+}
+.card2{
+    background-color:#d9fbe5 ;
+}
+.card3{
+    background-color:#f2e6ff ;
+}
+/************************* foot ************************/
+.foot{
+    margin-top: 4%;
+    background-color:#f0f8ff;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+.content{
+    float: left;
+    padding-left: 13%;
+    padding-block: 2%;
+    text-align: center;
+    font-weight:bold;
+}
+/***************************** Fourth Sectionand and its container **********************************/
+/* form */
+.form-style{
+    width: 60%;
+    margin: auto;
+    padding: 5%;
+    background-color:#f0f8ff;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+::placeholder{
+    font-size: 1rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+option{
+    font-size: 1rem;
+}
+select{
+    font-size: 1rem;
+}
+.first-name {
+    width:45% ;
+    padding-bottom: 2%;
+    float: left;
+    margin-right: 2.5%;
+}
+.last-name{
+    width:50% ;
+    padding-bottom: 2%;
+    float: left;
+    margin-left: 2.5%;
+}
+.email{
+    width: 100%;
+    padding-top: 3%;
+}
+.form-style h2{
+    width: 30%;
+    margin: auto;
+    margin-bottom: 5%;
+}
+.phone{
+    width: 100%;
+    padding-top: 3%;
+}
+.membership{
+    width: 100%;
+    padding-top: 3%;
+}
+.fitness-goals{
+    width: 100%;
+    padding-top: 3%;
+}
+.end{
+    margin-top: 2%;
+}
+.end button{
+    width: 100%;
+    background-color: black;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight:bold;
+    font-size: 1.5rem;
+    padding: 15px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.end p{
+    color:cadetblue;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 13%;
+}
+.color-red{
+    margin-left: 30%;
+    font-family: 'Times New Roman', Times, serif;
+}
+/***************************** Fifth Sectionand and its content **********************************/
+.fifth-section{
+    width: 100%;
+    height: 70vh;
+    background-color: rgb(2, 2, 42);
+    margin-top: 2%;
+}
+.color-white{
+    color: white;
+}
+.color-gray{
+    color: gray;
+}
+/*********************** middle ************************/
+.middle{
+    width: 80%;
+    margin-left: 15%;
+    padding-top: 5%;
+}
+/*********************** fit-core ************************/
+.fit-core{
+    width: 45%;
+    float: left;
+    text-align: left;
+}
+.fit-core .text p{
+    text-align: left;
+    color:gray;
+    font-size: 1.5rem;
+}
+.fit-core .links a{
+    float: left;
+    margin-inline: 2%;
+    color:gainsboro;
+}
+/********************* quick-links ***********************/
+.quick-links{
+    width: 20%;
+    float: left;
+    margin-left: 5%;
+}
+.quick-links p a,h1{
+    display: block;
+    text-align: left;
+}
+.quick-links p a{
+    padding-bottom: 5%;
+    color:gainsboro;
+}
+
+/********************* contact-info *********************/
+.contact-info{
+    width: 20%;
+    float: left;
+    text-align: left;
+}
+/********************* footer-content *******************/
+.footer-content p{
+    float: left;
+    padding-right: 20%;
+}
+.hr-line{
+    width: 90%;
+    height: 1px;
+    background-color: white;
+}
+/******************** some-home-links *******************/
+.some-home-links ul li a{
+    float: left;
+    color: gainsboro;
+    padding-left: 5%;
+}
